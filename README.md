@@ -8,7 +8,7 @@ I deployed a web page so you can use a model in your browser: https://asr-dysart
 
 ## Training
 
-Use this Jupyter Notebook [wav2vec2-large-xls-r-300m-dysarthria-big-dataset.ipynb](wav2vec2-large-xls-r-300m-dysarthria-big-dataset.ipynb) to train your own model
+Use this Jupyter Notebook [wav2vec2-large-xls-r-300m-dysarthria-big-dataset.ipynb](training/wav2vec2-large-xls-r-300m-dysarthria-big-dataset.ipynb) to train your own model
 
 ## Installation
 
